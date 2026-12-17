@@ -10,7 +10,7 @@ Contributions welcome: open a pull request with one line per resource.
 
 - [Official](#official)
 - [Getting started](#getting-started)
-- [Recreate the trailer](#recreate-the-trailer)
+- [Projects](#projects)
 - [Networking](#networking)
 - [Radio and SDR](#radio-and-sdr)
 - [LoRa and mesh](#lora-and-mesh)
@@ -26,19 +26,18 @@ Contributions welcome: open a pull request with one line per resource.
 - [How to join development](https://docs.flipper.net/one/how-to-join) - Sub-projects, task tracker and contribution guide.
 - [GitHub: flipperdevices](https://github.com/flipperdevices) - Linux, MCU firmware, UI, hardware and docs repos.
 - [Kickstarter campaign](https://www.kickstarter.com/projects/flipper-devices/flipper-one) - Campaign page, updates and FAQ.
-- [Official trailer](https://vimeo.com/1247270085) - The Kickstarter video.
 - ["Flipper One: we need your help"](https://blog.flipper.net/flipper-one-we-need-your-help/) - The open-development announcement.
 
 ## Getting started
 
-- [Starter Kit for Flipper One](#) - Day-one setup, travel router, VPN home, ad blocking, network tester, Wi-Fi survey and AI copilot prompts. Free core recipes. *(link added at launch)*
+- [Starter Kit for Flipper One](https://github.com/jaredwards/flipper-one-starter-kit) - Day-one setup, travel router, VPN home, ad blocking, network tester, Wi-Fi survey and AI copilot prompts. Free core recipes.
 - [Flipper One specs, explained](https://www.cnx-software.com/2026/11/18/flipper-one-a-rockchip-rk3576-powered-portable-arm-linux-computer-and-networking-multi-tool/) - CNX Software's full hardware breakdown.
 
-## Recreate the trailer
+## Projects
 
-Step-by-step "missions" for the scenes in the trailer.
+Step-by-step builds with the gear, commands and AI prompts for each.
 
-- Hear the planes overhead - Live aircraft map plus tower voice with an SDR. *(Starter Kit mission)*
+- [Hear the planes overhead](https://github.com/jaredwards/flipper-one-starter-kit/blob/main/missions/planes.md) - Live aircraft map plus tower voice with an SDR. *(Starter Kit mission)*
 - Signal where your phone has none - 5G module as a hotspot.
 - Texts with no cell signal - LoRa module plus Meshtastic.
 - Hotel TV media box - Kodi over HDMI with CEC.
@@ -49,7 +48,7 @@ Step-by-step "missions" for the scenes in the trailer.
 - [WireGuard](https://www.wireguard.com/) - Fast, simple VPN for "VPN home" setups.
 - [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) - Network-wide ad and tracker blocking.
 - [NetworkManager](https://networkmanager.dev/) - What Flipper OS-style setups use for hotspots, bridges and NAT.
-- [iperf3](https://github.com/esnet/iperf) - Network throughput testing (seen in the trailer).
+- [iperf3](https://github.com/esnet/iperf) - Network throughput testing.
 - [Wireshark](https://www.wireshark.org/) - Packet analysis for your own network.
 
 ## Radio and SDR
@@ -67,7 +66,7 @@ Step-by-step "missions" for the scenes in the trailer.
 
 ## Media and desktop
 
-- [Kodi](https://kodi.tv/) - The media center shown in the trailer's hotel scene.
+- [Kodi](https://kodi.tv/) - Media center for any HDMI screen.
 - [FreeCAD](https://www.freecad.org/) - The CAD app shown in desktop mode.
 
 ## Home server

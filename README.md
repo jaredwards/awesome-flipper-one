@@ -25,12 +25,12 @@ Contributions welcome: open a pull request with one line per resource.
 - [Developer Portal](https://docs.flipper.net/one) - Open documentation for every sub-project.
 - [How to join development](https://docs.flipper.net/one/how-to-join) - Sub-projects, task tracker and contribution guide.
 - [GitHub: flipperdevices](https://github.com/flipperdevices) - Linux, MCU firmware, UI, hardware and docs repos.
-- [Kickstarter campaign](https://www.kickstarter.com/projects/flipper-devices/flipper-one) - Campaign page, updates and FAQ.
 - ["Flipper One: we need your help"](https://blog.flipper.net/flipper-one-we-need-your-help/) - The open-development announcement.
 
 ## Getting started
 
 - [Starter Kit for Flipper One](https://github.com/jaredwards/flipper-one-starter-kit) - Day-one setup, travel router, VPN home, ad blocking, network tester, Wi-Fi survey and AI copilot prompts. Free core recipes.
+- [Field Pack for Flipper One](https://flipperkit.gumroad.com/l/field-pack) - Seven missions in one printable guide with scripts. Paid ($9), by the maintainer of this list.
 - [Flipper One specs, explained](https://www.cnx-software.com/2026/11/18/flipper-one-a-rockchip-rk3576-powered-portable-arm-linux-computer-and-networking-multi-tool/) - CNX Software's full hardware breakdown.
 
 ## Projects
@@ -38,6 +38,9 @@ Contributions welcome: open a pull request with one line per resource.
 Step-by-step builds with the gear, commands and AI prompts for each.
 
 - [Hear the planes overhead](https://github.com/jaredwards/flipper-one-starter-kit/blob/main/missions/planes.md) - Live aircraft map plus tower voice with an SDR. *(Starter Kit mission)*
+- [Is there a camera in this room?](https://github.com/jaredwards/flipper-one-starter-kit/blob/main/missions/camera-check.md) - Listen-only scan for hidden Wi-Fi cameras. *(Starter Kit mission)*
+- [Hear your own car's tire sensors](https://github.com/jaredwards/flipper-one-starter-kit/blob/main/missions/tires.md) - Read your tire pressures with an RTL-SDR. *(Starter Kit mission)*
+- [Are camera glasses near you?](https://github.com/jaredwards/flipper-one-starter-kit/blob/main/missions/glasses-check.md) - Flag the Bluetooth adverts smart glasses send. *(Starter Kit mission)*
 - Signal where your phone has none - 5G module as a hotspot.
 - Texts with no cell signal - LoRa module plus Meshtastic.
 - Hotel TV media box - Kodi over HDMI with CEC.
@@ -53,7 +56,6 @@ Step-by-step builds with the gear, commands and AI prompts for each.
 
 ## Radio and SDR
 
-- [Built-in SDR via the Wi-Fi chip](https://www.kickstarter.com/projects/flipper-devices/flipper-one/posts/4886197) - The MT7921 can capture raw I/Q in the 2.4/5/6 GHz bands (BirriaSDR).
 - [readsb](https://github.com/wiedehopf/readsb) - ADS-B decoder for live aircraft tracking.
 - [tar1090](https://github.com/wiedehopf/tar1090) - The aircraft map web interface.
 - [RTL-SDR Blog](https://www.rtl-sdr.com/) - Tutorials and news for cheap SDR dongles.
@@ -75,7 +77,7 @@ Step-by-step builds with the gear, commands and AI prompts for each.
 
 ## Hardware and mods
 
-- [Mounting system and 3D models](https://www.kickstarter.com/projects/flipper-devices/flipper-one) - Open module mounts you can design and print.
+- [flipperone-mechanics](https://github.com/flipperdevices/flipperone-mechanics) - Flipper's own 3D models of the case, under an open hardware licence.
 
 ## Community
 

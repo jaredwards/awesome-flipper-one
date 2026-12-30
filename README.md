@@ -2,7 +2,7 @@
 
 A curated list of resources for the [Flipper One](https://flipper.net/pages/flipper-one), the open Linux multi-tool from Flipper Devices. Unofficial and community-maintained; not affiliated with Flipper Devices.
 
-The Flipper One is a pocket Debian Linux computer built for networking: two Gigabit Ethernet ports, Wi-Fi, an M.2 slot for 5G, LoRa and SDR modules, and HDMI/DisplayPort out. It is **not** a Flipper Zero replacement (no Sub-GHz, NFC, RFID or IR).
+The Flipper One is a pocket Debian Linux computer built for networking: two Gigabit Ethernet ports, Wi-Fi, an M.2 slot for a 5G modem or SSD, LoRa and SDR modules that connect over USB, and HDMI/DisplayPort out. It is **not** a Flipper Zero replacement (no Sub-GHz, NFC, RFID or IR).
 
 Contributions welcome: open a pull request with one line per resource.
 
